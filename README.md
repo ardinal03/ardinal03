@@ -1,9 +1,3 @@
-# Ardinal Arif
-
-Android Engineer · Lembang, KBB, Indonesia · [ardinal.arif.s@gmail.com](mailto:ardinal.arif.s@gmail.com)
-
-> 7 years on Android (Kotlin & Compose). Di luar kerjaan, ngoprek Go dan Linux tooling buat dipakai sendiri.
-
 ### Projects
 
 | Project | Overview | Language |
@@ -16,3 +10,7 @@ Android Engineer · Lembang, KBB, Indonesia · [ardinal.arif.s@gmail.com](mailto
 
 - **Android** · `Kotlin` `Java`
 - **Ngoprek** · `Go` `Python` `Shell`
+
+### Contact
+
+[ardinal.arif.s@gmail.com](mailto:ardinal.arif.s@gmail.com)
