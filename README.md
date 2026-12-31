@@ -3,16 +3,14 @@
 Building local-first software for **Android** and **Ubuntu GNOME** — small footprints, zero cloud accounts, zero telemetry, all open source under **GPL-3.0**.
 
 <p>
-  <img src="https://img.shields.io/badge/Pilot-Gekka-E5A93B?style=flat-square" alt="Pilot - Gekka" />
   <img src="https://img.shields.io/badge/AEX%20Ecosystem-6%20Projects-4F8CFF?style=flat-square" alt="AEX Ecosystem - 6 Projects" />
   <img src="https://img.shields.io/badge/Android-Mobile%20%26%20TV-3DDC84?style=flat-square&logo=android&logoColor=070A10" alt="Android" />
   <img src="https://img.shields.io/badge/Ubuntu%20GNOME-Wayland%20%26%20GTK4-E95420?style=flat-square&logo=ubuntu&logoColor=white" alt="Ubuntu GNOME" />
-  <img src="https://img.shields.io/badge/License-GPL--3.0-10B981?style=flat-square" alt="GPL-3.0" />
+  <img src="https://img.shields.io/badge/Architecture-100%25%20Local--First-10B981?style=flat-square" alt="100% Local-First" />
+  <img src="https://img.shields.io/badge/License-GPL--3.0-E5A93B?style=flat-square" alt="GPL-3.0" />
 </p>
 
-### Pilot Project
-
-<sub>Flagship project under active long-term development.</sub>
+## **[Gekka](https://github.com/ardinal03/gekka)** · <a href="https://github.com/ardinal03/gekka/releases/latest"><code>v1.0.0</code></a> · <a href="https://ardinal03.github.io/gekka/">Showcase ↗</a>
 
 <p>
   <a href="https://github.com/ardinal03/gekka">
@@ -21,20 +19,21 @@ Building local-first software for **Android** and **Ubuntu GNOME** — small foo
 </p>
 
 <p>
-  <img src="https://img.shields.io/badge/PILOT-ACTIVE-E5A93B?style=flat-square" alt="Pilot Active" align="absmiddle" />&nbsp;
-  <strong><a href="https://github.com/ardinal03/gekka">Gekka</a></strong> · <a href="https://github.com/ardinal03/gekka/releases/latest"><code>v1.0.0</code></a> · <a href="https://ardinal03.github.io/gekka/">Showcase ↗</a> · <code>Kotlin</code> <code>Camera2</code> <code>OpenGL ES 3.2</code> <code>Compose</code>
+  <img src="https://img.shields.io/badge/Gekka-Active%20Development-E5A93B?style=flat-square" alt="Gekka - Active Development" />
+  <img src="https://img.shields.io/badge/Kotlin-161B22?style=flat-square&logo=kotlin&logoColor=7F52FF" alt="Kotlin" />
+  <img src="https://img.shields.io/badge/Camera2%20%2B%20OpenGL%20ES%203.2-161B22?style=flat-square&logo=opengl&logoColor=E5A93B" alt="Camera2 + OpenGL ES 3.2" />
+  <img src="https://img.shields.io/badge/100%25%20Offline-0%20B%20Network-10B981?style=flat-square" alt="100% Offline" />
 </p>
 
-100% offline film &amp; digicam camera studio calibrated for **Samsung Galaxy S25 Ultra** and Galaxy flagships — zero internet permission, zero GPS leaks.
-- **17 bundled `17³` 3D `.cube` LUTs** with multi-pass optical halation and 2-octave silver-halide grain.
-- **Real-time 4K 60fps Live-LUT MP4** video recording with fused OIS+EIS preview stabilization.
-- **Non-destructive Re-Preset Editor**, 4 editorial frames, and `<0.5s` lossless video trim.
+**100% offline film &amp; digicam camera studio calibrated for Samsung Galaxy S25 Ultra and Galaxy flagships — zero internet permission, zero GPS leaks.**
+
+- **17 bundled `17³` 3D `.cube` LUTs** with **multi-pass optical halation** and **2-octave silver-halide grain**.
+- **Real-time 4K 60fps Live-LUT MP4** video recording with **fused OIS+EIS preview stabilization**.
+- **Non-destructive Re-Preset Editor**, **4 editorial frames**, and **`<0.5s` lossless video trim**.
 
 ---
 
-### AEX Ecosystem
-
-<sub>Local-first tools for Ubuntu GNOME desktops and living-room Android TV / 1 GB RAM set-top boxes.</sub>
+### More from AEX Ecosystem
 
 <table>
   <tr>
