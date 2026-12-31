@@ -1,3 +1,15 @@
+### AEX Ecosystem
+
+Building local-first utilities for **Ubuntu GNOME** and **Android** — small footprints, zero cloud accounts, zero telemetry, all open source under **GPL-3.0**.
+
+<p>
+  <img src="https://img.shields.io/badge/AEX%20Ecosystem-6%20Projects-4F8CFF?style=flat-square" alt="AEX Ecosystem - 6 Projects" />
+  <img src="https://img.shields.io/badge/Ubuntu%20GNOME-Wayland%20%26%20GTK4-E95420?style=flat-square&logo=ubuntu&logoColor=white" alt="Ubuntu GNOME" />
+  <img src="https://img.shields.io/badge/Android-Mobile%20%26%20TV-3DDC84?style=flat-square&logo=android&logoColor=070A10" alt="Android" />
+  <img src="https://img.shields.io/badge/Architecture-100%25%20Local--First-10B981?style=flat-square" alt="100% Local-First" />
+  <img src="https://img.shields.io/badge/License-GPL--3.0-F59E0B?style=flat-square" alt="GPL-3.0" />
+</p>
+
 ### Projects
 
 <table>
@@ -7,16 +19,18 @@
         <img src="https://raw.githubusercontent.com/ardinal03/aexdeck/main/site/assets/og-preview.png" alt="AEXDeck" width="100%" />
       </a>
       <br /><br />
-      <strong><a href="https://github.com/ardinal03/aexdeck">AEXDeck</a></strong> · <a href="https://ardinal03.github.io/aexdeck/">showcase ↗</a> · <code>Go</code> <code>Kotlin</code><br />
-      <sub>Turn a spare Android phone or tablet into a local Wi-Fi control deck for Ubuntu GNOME (TLS + Ed25519).</sub>
+      <strong><a href="https://github.com/ardinal03/aexdeck">AEXDeck</a></strong> · <a href="https://github.com/ardinal03/aexdeck/releases/latest"><code>v2.2.0</code></a> · <a href="https://ardinal03.github.io/aexdeck/">Showcase ↗</a><br />
+      <code>Go</code> <code>Kotlin</code> <code>GTK3</code> · <sub>LAN TLS + Ed25519 · 6 Extensions</sub><br />
+      <sub>Turn a spare Android phone or tablet into a local Wi-Fi control deck for Ubuntu GNOME.</sub>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/ardinal03/gekka">
         <img src="https://raw.githubusercontent.com/ardinal03/gekka/main/site/assets/og-preview.png" alt="Gekka" width="100%" />
       </a>
       <br /><br />
-      <strong><a href="https://github.com/ardinal03/gekka">Gekka</a></strong> · <a href="https://ardinal03.github.io/gekka/">showcase ↗</a> · <code>Kotlin</code> <code>OpenGL</code><br />
-      <sub>100% offline film &amp; digicam camera studio with 17 bundled 3D LUTs and zero internet permission.</sub>
+      <strong><a href="https://github.com/ardinal03/gekka">Gekka</a></strong> · <a href="https://github.com/ardinal03/gekka/releases/latest"><code>v1.0.0</code></a> · <a href="https://ardinal03.github.io/gekka/">Showcase ↗</a><br />
+      <code>Kotlin</code> <code>Camera2</code> <code>OpenGL</code> · <sub>17 3D LUTs · 0 B Network</sub><br />
+      <sub>Offline film &amp; digicam camera studio with 4K 60fps Live-LUT video for Galaxy flagships.</sub>
     </td>
   </tr>
   <tr>
@@ -25,15 +39,17 @@
         <img src="https://raw.githubusercontent.com/ardinal03/aexfan/main/site/assets/og-preview.png" alt="AEXFan" width="100%" />
       </a>
       <br /><br />
-      <strong><a href="https://github.com/ardinal03/aexfan">AEXFan</a></strong> · <a href="https://ardinal03.github.io/aexfan/">showcase ↗</a> · <code>Python</code> <code>GTK4</code><br />
-      <sub>Linear ACPI EC fan curves, thermal guard daemon, and native GTK4 dashboard for HP OMEN on Linux.</sub>
+      <strong><a href="https://github.com/ardinal03/aexfan">AEXFan</a></strong> · <a href="https://github.com/ardinal03/aexfan/releases/latest"><code>v1.1.0</code></a> · <a href="https://ardinal03.github.io/aexfan/">Showcase ↗</a><br />
+      <code>Python</code> <code>GTK4</code> <code>systemd</code> · <sub>&lt; 40 MB RAM · 92°C Failsafe</sub><br />
+      <sub>Linear ACPI EC fan curves, thermal guard daemon, and native dashboard for HP OMEN on Linux.</sub>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/ardinal03/aexpack">
         <img src="https://raw.githubusercontent.com/ardinal03/aexpack/main/site/assets/og-preview.png" alt="AEXPack" width="100%" />
       </a>
       <br /><br />
-      <strong><a href="https://github.com/ardinal03/aexpack">AEXPack</a></strong> · <a href="https://ardinal03.github.io/aexpack/">showcase ↗</a> · <code>Python</code> <code>GTK4</code><br />
+      <strong><a href="https://github.com/ardinal03/aexpack">AEXPack</a></strong> · <a href="https://github.com/ardinal03/aexpack/releases/latest"><code>v1.0.0</code></a> · <a href="https://ardinal03.github.io/aexpack/">Showcase ↗</a><br />
+      <code>Python</code> <code>GTK4</code> <code>Polkit</code> · <sub>Snap · APT · Flatpak</sub><br />
       <sub>Expose hidden Snap, APT, and Flatpak storage bloat on Ubuntu GNOME and clean it safely.</sub>
     </td>
   </tr>
@@ -43,21 +59,23 @@
         <img src="https://raw.githubusercontent.com/ardinal03/aextube/main/site/assets/og-preview.png" alt="AEXTube" width="100%" />
       </a>
       <br /><br />
-      <strong><a href="https://github.com/ardinal03/aextube">AEXTube</a></strong> · <a href="https://ardinal03.github.io/aextube/">showcase ↗</a> · <code>Kotlin</code> <code>Media3</code><br />
-      <sub>6 MB client-only IPTV player for Android TV and 1 GB RAM STBs with phone LAN QR playlist upload.</sub>
+      <strong><a href="https://github.com/ardinal03/aextube">AEXTube</a></strong> · <a href="https://github.com/ardinal03/aextube/releases/latest"><code>v1.0.0</code></a> · <a href="https://ardinal03.github.io/aextube/">Showcase ↗</a><br />
+      <code>Kotlin</code> <code>Media3</code> <code>FFmpeg</code> · <sub>~6 MB APK · LAN QR Upload</sub><br />
+      <sub>Client-only IPTV player for Android TV and 1 GB RAM STBs with phone LAN QR playlist upload.</sub>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/ardinal03/aextv">
         <img src="https://raw.githubusercontent.com/ardinal03/aextv/main/site/assets/og-preview.png" alt="AEX TV OS" width="100%" />
       </a>
       <br /><br />
-      <strong><a href="https://github.com/ardinal03/aextv">AEX TV OS</a></strong> · <a href="https://ardinal03.github.io/aextv/">showcase ↗</a> · <code>Kotlin</code> <code>C</code><br />
-      <sub>Fast, ad-free custom Android TV OS built to revive legacy 1 GB RAM ISP set-top boxes (ZTE B860H v1.1).</sub>
+      <strong><a href="https://github.com/ardinal03/aextv">AEX TV OS</a></strong> · <a href="https://github.com/ardinal03/aextv/releases/latest"><code>v1.0.0</code></a> · <a href="https://ardinal03.github.io/aextv/">Showcase ↗</a><br />
+      <code>Kotlin</code> <code>C</code> <code>AOSP 6</code> · <sub>13.1s Boot · 336 KB Root</sub><br />
+      <sub>Fast, ad-free custom Android TV OS built to revive legacy 1 GB RAM set-top boxes (B860H).</sub>
     </td>
   </tr>
 </table>
 
-### Languages
+### Stack &amp; Contact
 
 <table>
   <tr>
@@ -65,6 +83,8 @@
     <td>
       <img src="https://img.shields.io/badge/Kotlin-161B22?style=flat-square&logo=kotlin&logoColor=7F52FF" alt="Kotlin" />
       <img src="https://img.shields.io/badge/Java-161B22?style=flat-square&logo=openjdk&logoColor=ED8B00" alt="Java" />
+      <img src="https://img.shields.io/badge/Jetpack%20Compose-161B22?style=flat-square&logo=jetpackcompose&logoColor=4285F4" alt="Jetpack Compose" />
+      <img src="https://img.shields.io/badge/OpenGL%20ES-161B22?style=flat-square&logo=opengl&logoColor=5586A4" alt="OpenGL ES" />
     </td>
   </tr>
   <tr>
@@ -73,6 +93,7 @@
       <img src="https://img.shields.io/badge/Go-161B22?style=flat-square&logo=go&logoColor=00ADD8" alt="Go" />
       <img src="https://img.shields.io/badge/Python-161B22?style=flat-square&logo=python&logoColor=3776AB" alt="Python" />
       <img src="https://img.shields.io/badge/C-161B22?style=flat-square&logo=c&logoColor=A8B9CC" alt="C" />
+      <img src="https://img.shields.io/badge/GTK4%20%2F%20Libadwaita-161B22?style=flat-square&logo=gnome&logoColor=4A86CF" alt="GTK4 / Libadwaita" />
       <img src="https://img.shields.io/badge/Shell-161B22?style=flat-square&logo=gnubash&logoColor=10B981" alt="Shell" />
     </td>
   </tr>
